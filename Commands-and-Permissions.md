@@ -25,3 +25,9 @@
 | Command | Permission  | Description |
 | :------: | :------: | :------: |
 | /chatspy | fmessage.chatspy | Displays messages sent by msg/group  |
+
+### Others
+
+| Command | Permission  | Description |
+| :------: | :------: | :------: |
+| | fmessage.fmessage.colors| Allows you to have colors or effects in a message (Bukkit Permission)  |
