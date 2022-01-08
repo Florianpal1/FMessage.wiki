@@ -30,4 +30,4 @@
 
 | Command | Permission  | Description |
 | :------: | :------: | :------: |
-| | fmessage.fmessage.colors| Allows you to have colors or effects in a message (Bukkit Permission)  |
+| | fmessage.colors| Allows you to have colors or effects in a message (Bukkit Permission)  |
