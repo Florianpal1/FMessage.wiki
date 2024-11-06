@@ -1,6 +1,6 @@
 ## Commands and Permissions
 
-### Common
+### General
 
 | Command | Permission  | Description |
 | :------: | :------: | :------: |
@@ -8,6 +8,7 @@
 | /r [message] | fmessage.r | Allows you to reply to the last person who sent you a message.  |
 | /ignore [username] | fmessage.ignore | Allows you to ignore a person’s messages |
 | /unignore [username] | fmessage.unignore | Stops ignoring a person’s messages  |
+| /nick (nicname) | fmessage.nick | Rename player  |
 
 ### Group
 
@@ -30,4 +31,5 @@
 
 | Command | Permission  | Description |
 | :------: | :------: | :------: |
-| | fmessage.colors| Allows you to have colors or effects in a message (Bukkit Permission)  |
+| | fmessage.colors| Allows you to have colors or effects in a message  |
+| | fmessage.nick.colors| Allows you to have colors or effects in nickname  |
