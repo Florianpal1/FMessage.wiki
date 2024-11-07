@@ -1,4 +1,4 @@
-# Config.yml
+# config.yml
 ```
 lang: "en"
 
