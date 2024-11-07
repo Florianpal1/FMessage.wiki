@@ -1,4 +1,4 @@
-## Config.yml
+# config.yml
 ```
 version: 1
 
@@ -9,6 +9,12 @@ format:
   spyChatFormat: "&f[&7{sender} &f => &7 {target}&f]&7: &r{message}"
   groupFormat: ""
 ```
-
-## Lang
+# database.yml
+```
+version: 1
+database:
+  url: "jdbc:mysql://localhost:3306/test"
+  user: "root"
+  password: ""
+```
 
