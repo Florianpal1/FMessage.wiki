@@ -1,0 +1,12 @@
+# Config.yml
+```
+lang: "en"
+
+chatFormat:
+  general: "&7{displayName}&7: &r{message}"
+  staffChat: "[StaffChat] &7{displayName}&7: &r{message}"
+
+ignoreFormat: "&7This is a message you have decided to ignore."
+floodFormat: "Your message contains a flood. It was automatically deleted."
+spamFormat: "Your message contains too many uppercase letters. It has been automatically written in lower case."
+```
